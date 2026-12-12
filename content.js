@@ -8,7 +8,7 @@ const portfolio = {
   status: "持续充电中",
   location: "中国 · 徐闻",
   email: "2972981691@qq.com",
-  github: "https://github.com/kaiyang-teacher",
+  github: "https://github.com/linguoyan",
   csdn: "https://blog.csdn.net/linguoyan4408",
   gitee: "https://gitee.com/linguoyan4408/",
   resumeUrl: "",
